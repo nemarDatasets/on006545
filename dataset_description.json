@@ -23,5 +23,8 @@
       "DOI": "doi:10.18112/openneuro.ds006545.v1.0.0"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Participants gave written informed consent before beginning the study in accordance with the ethical review of the Advarra IRB (#Pro00074416), which approved this study, and the Declaration of Helsinki."
+  ]
 }
